@@ -9,7 +9,13 @@
         "dev:web": "npm run dev --workspace=apps/web",
         "dev:mobile": "npm run start --workspace=apps/mobile",
         "build:web": "npm run build --workspace=apps/web",
-        "build:core": "npm run build --workspace=packages/core"
+        "build:core": "npm run build --workspace=packages/core",
+        "mobile": "node scripts/limit-break.mjs tasks",
+        "mobile:tasks": "node scripts/limit-break.mjs tasks",
+        "mobile:challenge": "node scripts/limit-break.mjs challenge",
+        "mobile:workout": "node scripts/limit-break.mjs workout",
+        "check:core": "npm run typecheck --workspace=packages/core",
+        "check:xp": "node native/verify-existing-xp.cjs"
     },
     "overrides": {
         "react": "19.1.0",

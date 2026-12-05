@@ -16,3 +16,17 @@ dist
 # OS
 .DS_Store
 Thumbs.db
+
+# Native and local development state
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+.expo/
+.gradle/
+local.properties
+native/android/**/build/
+*.apk
+*.aab
